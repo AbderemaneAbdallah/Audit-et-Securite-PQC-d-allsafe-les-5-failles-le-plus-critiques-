@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <set name="device-name/sdk_gphone64_x86_64 android-installer/ android-min-sdk/23 fire-android/37 kotlin/2.1.0 fire-rtdb/21.0.0 fire-app-check/18.0.0 fire-gcs/21.0.1 fire-stg-ktx/21.0.1 fire-core/21.0.0 fire-db-ktx/21.0.0 device-brand/google fire-core-ktx/21.0.0 android-platform/ android-target-sdk/35 device-model/emu64xa">
+        <string>2026-12-07</string>
+        <string>2026-12-06</string>
+    </set>
+    <set name="device-name/sdk_gphone64_x86_64 android-installer/ android-min-sdk/23 fire-android/37 kotlin/2.1.0 fire-app-check/18.0.0 fire-rtdb/21.0.0 fire-gcs/21.0.1 fire-stg-ktx/21.0.1 fire-core/21.0.0 fire-db-ktx/21.0.0 device-brand/google fire-core-ktx/21.0.0 android-platform/ android-target-sdk/35 device-model/emu64xa">
+        <string>2026-12-05</string>
+    </set>
+    <long name="fire-count" value="4" />
+    <string name="last-used-date">2026-12-08</string>
+    <set name="device-name/sdk_gphone64_x86_64 android-installer/ android-min-sdk/23 fire-android/37 kotlin/2.1.0 fire-rtdb/21.0.0 fire-app-check/18.0.0 fire-stg-ktx/21.0.1 fire-gcs/21.0.1 fire-core/21.0.0 fire-db-ktx/21.0.0 device-brand/google fire-core-ktx/21.0.0 android-platform/ android-target-sdk/35 device-model/emu64xa">
+        <string>2026-12-08</string>
+    </set>
+</map>
